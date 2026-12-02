@@ -14,7 +14,7 @@ Oi! Sou o Renato. Estudo Análise e Desenvolvimento de Sistemas e trabalho na [J
 
 <a href="https://github.com/RenatoCaresia/quest-log"><img src="assets/main-quest.svg" alt="Main quest: Quest Log. Backlog gamificado de filmes, séries, jogos e livros. Cada título concluído vale XP: você sobe de nível, desbloqueia conquistas e finalmente termina o que começou. Next.js, TypeScript, Tailwind, Supabase, Vercel e TDD." width="100%"></a>
 
-<p align="right"><sub>▸ <a href="https://quest-log-coral.vercel.app">versão no ar</a> · <a href="https://github.com/RenatoCaresia/quest-log">repositório</a></sub></p>
+<p align="right"><sub>▶ <a href="https://quest-log-coral.vercel.app">versão no ar</a> · <a href="https://github.com/RenatoCaresia/quest-log">repositório</a></sub></p>
 
 <a href="https://github.com/RenatoCaresia/cubesat-telemetry-simulator"><img src="assets/side-cubesat.svg" alt="Side quest: CubeSat Telemetry. Simulador em Python de um CubeSat que gera telemetria de bateria, temperatura e órbita, envia pacotes para uma estação em solo e simula perda de pacotes." width="49%"></a>
 <a href="https://github.com/RenatoCaresia/construmac_site"><img src="assets/side-construmac.svg" alt="Side quest: Site Construmac. Site feito para a construtora Construmac, um cliente real, em HTML e CSS." width="49%"></a>

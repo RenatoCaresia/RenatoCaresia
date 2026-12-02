@@ -1,0 +1,33 @@
+# Gera a cobrinha neon a partir do gráfico de contribuições e publica no branch "output".
+# O README mostra o arquivo output/snake-neon.svg. As cores são a paleta do Quest Log.
+name: cobrinha neon
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, 3h17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gera a cobrinha
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-neon.svg?color_snake=#FFCB2E&color_dots=#1E1A29,#FF4D3D,#FF5CC0,#2FE3EE,#46EE7E
+
+      - name: Publica no branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
